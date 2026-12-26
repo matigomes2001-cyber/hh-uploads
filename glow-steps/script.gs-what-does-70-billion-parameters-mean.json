@@ -1,0 +1,25 @@
+{
+  "title": "What Does 70 Billion Parameters Mean in AI?",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.28,
+  "music": "bed",
+  "captions": false,
+  "sources": [
+    "DataCamp, 'LLM Parameters Explained' (datacamp.com/tutorial/llm-parameters-explained): 'LLM parameters are the numbers a model learns during training'; '70B' means about 70 billion parameters; 'Parameter count does matter but only up to a point.'",
+    "MIT Technology Review, 'What even is a parameter?' (7 Jan 2026): each parameter starts at a random value; training tweaks every parameter so the next error is smaller; 'a small model trained on a lot of data can outperform a larger model trained on less data'.",
+    "IBM, 'What are LLM parameters?' (ibm.com/think/topics/llm-parameters): parameters include weights and biases, learned from the training data; counts can reach into the billions."
+  ],
+  "lines": [
+    { "text": "What does seventy billion parameters actually mean?", "caps": "seventy billion *parameters?", "gap": 0.32 },
+    { "text": "A parameter is just one number inside the AI, and at the start, it's completely random.", "caps": "one *number | at the start *random" },
+    { "text": "Then the model reads some text, and guesses the next word.", "caps": "reads | *guesses" },
+    { "text": "Every time it's wrong, all its numbers get nudged a tiny bit.", "caps": "wrong | *nudged" },
+    { "text": "Repeat that over and over, and the random numbers turn into everything the AI has learned.", "caps": "*repeat | *learned" },
+    { "text": "So seventy billion parameters just means seventy billion learned numbers.", "caps": "seventy billion *numbers", "gap": 0.35 },
+    { "text": "But bigger isn't always better, because a smaller model trained on more data can beat a larger one.", "caps": "bigger | *smaller | *beat", "gap": 0.35 },
+    { "text": "So a parameter? It's just one number the AI learned.", "caps": "*parameter | one *number" }
+  ]
+}
