@@ -1,0 +1,24 @@
+{
+  "title": "Does Saying Please to AI Actually Help?",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.28,
+  "music": "bed",
+  "captions": false,
+  "sources": [
+    "Fortune, 'Being mean to ChatGPT can boost its accuracy, but scientists warn you may regret it' (30 Oct 2025, updated Nov 2026): Penn State preprint by Akhil Kumar and Om Dobariya; 50 multiple-choice questions; ChatGPT-4o; very rude prompts scored about four percentage points higher (84.8%) than very polite ones; small sample, one model, not peer reviewed; researchers note newer models may cancel tone effects. https://fortune.com/2025/10/30/being-mean-to-chatgpt-can-boost-its-accuracy-but-scientists-warn-that-you-may-regret-it-in-a-new-study-exploring-the-consequences/",
+    "Yin et al., 'Should We Respect LLMs? A Cross-Lingual Study on the Influence of Prompt Politeness on LLM Performance' (arXiv 2402.14531, 2024): English, Chinese, Japanese; impolite prompts often result in poor performance; overly polite language does not guarantee better outcomes. https://arxiv.org/abs/2402.14531",
+    "Advice (goal, details, format) is standard prompting guidance already covered earlier in this series; no new claim."
+  ],
+  "lines": [
+    { "text": "Does saying please to AI actually change its answers?", "gap": 0.32 },
+    { "text": "Researchers have tested it, and the results are messy.", "gap": 0.32 },
+    { "text": "In step one, a Penn State team gave G P T four o fifty quiz questions, and the rudest prompts scored about four points higher than the politest." },
+    { "text": "But in step two, an earlier study in three languages found rude prompts often did worse, and extra polite ones weren't guaranteed better." },
+    { "text": "So in step three, tone is only a small nudge, and it can flip with the model and the test." },
+    { "text": "And step four is what really helps: say your goal, add the details, and name the format you want.", "gap": 0.4 },
+    { "text": "So, does please matter? Barely. Saying exactly what you want does." }
+  ]
+}
