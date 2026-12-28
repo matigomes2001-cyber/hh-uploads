@@ -1,0 +1,25 @@
+{
+  "title": "How Does AI Plug Into Your Apps?",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.28,
+  "music": "bed",
+  "captions": false,
+  "sources": [
+    "Wikipedia, 'Model Context Protocol' (stored copy retrieved 2026-12-28): an open standard and open-source framework introduced by Anthropic in November 2024 to standardize how AI systems integrate and share data with external tools, systems and data sources; in December 2025 Anthropic donated MCP to the Agentic AI Foundation, a directed fund under the Linux Foundation.",
+    "Linux Foundation press release, 'Linux Foundation Announces the Formation of the Agentic AI Foundation' (9 Dec 2025): MCP described as a universal standard protocol for connecting AI models to tools, data and applications; MCP among the founding contributions.",
+    "Security: Wikipedia's MCP page, citing Invariant Labs (April 2025) on tool-poisoning attacks and CVE-2025-6514 in mcp-remote: connected servers can be a risk, hence 'only add tools you trust and check what you allow'. The video makes no claim that every app asks for approval."
+  ],
+  "lines": [
+    { "text": "How does AI plug into your calendar, your files, your apps?", "gap": 0.32 },
+    { "text": "Often through M C P, an open standard introduced by Anthropic in twenty twenty-four, then handed to the Linux Foundation.", "gap": 0.3 },
+    { "text": "Think of it as one shared plug that fits every app." },
+    { "text": "Step one: an app lists what it can do, like read a file or add an event." },
+    { "text": "Step two: the AI picks the right tool and asks for it." },
+    { "text": "Step three: the app does the job and sends the answer back." },
+    { "text": "One catch: every connection is access, so only add tools you trust, and check what you allow.", "gap": 0.4 },
+    { "text": "So how does AI plug into your apps? With one shared plug." }
+  ]
+}
