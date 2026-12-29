@@ -1,0 +1,24 @@
+{
+  "title": "What Is AI Slop? How to Spot It",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.28,
+  "music": "bed",
+  "captions": false,
+  "sources": [
+    "Merriam-Webster, '2025 Word of the Year: Slop' (https://www.merriam-webster.com/wordplay/word-of-the-year), confirmed by news coverage: Fortune 15 Dec 2025, CBS News, Boston Globe, WBUR 16 Dec 2025.",
+    "Definition as quoted by GeekWire (Etzioni and Weld, 16 Oct 2026): 'digital content of low quality that is produced usually in quantity by means of artificial intelligence'.",
+    "Spotting tips are general media-literacy advice (check author, source, original), not claims about a specific tool; the video avoids naming visual tells that may change as models improve."
+  ],
+  "lines": [
+    { "text": "Why did a dictionary pick the word slop as its word of the year?", "gap": 0.32 },
+    { "text": "Well, it means low quality digital content, made in bulk by AI, and it keeps filling up our feeds.", "gap": 0.32 },
+    { "text": "So how do you spot it? Step one, ask who made it, because slop often has no author and no real source." },
+    { "text": "Step two, look closer, since slop can feel generic, or hide odd little details that don't add up." },
+    { "text": "Step three, search for the original, because real stories can be traced back to a source." },
+    { "text": "But here's the twist: AI isn't the problem, since plenty of good work uses it. Careless, mass made content is.", "gap": 0.4 },
+    { "text": "So now you know why slop is the word of the year, and how to spot it." }
+  ]
+}
