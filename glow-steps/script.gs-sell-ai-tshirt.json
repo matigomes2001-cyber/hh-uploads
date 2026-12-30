@@ -1,0 +1,25 @@
+{
+  "title": "Can You Sell AI Designs on a T-Shirt?",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.28,
+  "music": "bed",
+  "captions": false,
+  "sources": [
+    "Printify, 'Third-Party AI Tool Terms of Use' (https://printify.com/third-party-ai-tool-terms-of-use/, last updated 17 Sep 2026): 'You are responsible for clearing the rights for any Output you use commercially'; 'you may not be able to claim copyright ownership in Outputs generated solely by an AI system'; 'You may not claim any exclusive rights to any Output'; 'You must not represent any Output as being entirely human-generated'. The video attributes these to Printify's AI-tool terms and tells viewers to read the current terms.",
+    "Print on demand (a shop prints and ships each order so the seller holds no stock) is the standard definition of the model; stated generically, no income claims.",
+    "TechCrunch, 8 Jun 2026, 'Amazon now lets you design custom merch using AI': context only (consumer feature); not used as a fact in the video."
+  ],
+  "lines": [
+    { "text": "Can you really sell a T-shirt design that an AI drew?", "gap": 0.32 },
+    { "text": "Well, people try it with print on demand, where a shop prints and ships each order.", "gap": 0.32 },
+    { "text": "Step one, clear the rights, because Printify's AI terms say you're responsible for what you sell." },
+    { "text": "Step two, don't count on owning it, since AI-made art may not get copyright." },
+    { "text": "Step three, be honest, because you can't pass it off as fully human made." },
+    { "text": "But here's the twist: making the picture is easy, checking it is the job.", "gap": 0.4 },
+    { "text": "So try one design, and check it for logos and names first." },
+    { "text": "Can you sell a T-shirt an AI drew? Yes, if you clear the rights and say so." }
+  ]
+}
