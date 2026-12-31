@@ -1,0 +1,24 @@
+{
+  "title": "Can AI Shrink Your New Year's Resolution?",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.28,
+  "music": "bed",
+  "captions": false,
+  "sources": [
+    "Google, 'Gemini prompts to help you keep your New Year's resolutions' (blog.google, 19 Dec 2025): resolutions turned into concrete plans with prompts; example prompts ask for a step-by-step schedule that builds over time and for simple daily tasks of no more than 20 minutes each; the post notes generative AI is experimental.",
+    "Tom's Guide, 'Which AI is best for New Year's resolutions? I tested ChatGPT, Gemini and Claude' (30 Dec 2025): nine resolution prompts tried on three chatbots; highlights tiny-start ideas such as 'start with one thing' and a floor goal that is too small to fail.",
+    "General prompt advice, not a claim about a specific tool: give the goal and your real time, ask for a smaller first task, ask for obstacles and a backup plan, review the plan yourself, and keep private details such as bank numbers out of chats."
+  ],
+  "lines": [
+    { "text": "It's the last night of the year, so can AI help your resolution last past January?", "gap": 0.32 },
+    { "text": "Here's a trick, in three steps.", "gap": 0.3 },
+    { "text": "Step one, tell it your goal, and how much time you really have each day." },
+    { "text": "Step two, ask it to shrink that goal into one tiny task, something you can do in five minutes." },
+    { "text": "Step three, ask what could get in your way, and for a backup plan on those days." },
+    { "text": "But here's the twist: AI doesn't know your life, so check the plan yourself, and keep private details, like bank numbers, out of it.", "gap": 0.4 },
+    { "text": "So can AI help your resolution last past January? It can, if you start tiny." }
+  ]
+}
