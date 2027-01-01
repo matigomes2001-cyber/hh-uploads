@@ -1,0 +1,25 @@
+{
+  "title": "Can You Get Paid to Fix AI Translations?",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.28,
+  "music": "bed",
+  "captions": false,
+  "sources": [
+    "Kent State University, 'What You Need to Know About Working in Post-Editing' (https://www.kent.edu/mcls/translation-ma/blog/what-you-need-know-about-working-post-editing, read 2027-01-01): post-editing is 'the human correction of automatically processed translations'; editors review machine output and correct grammar and spelling, check that key terminology was translated correctly, and look for faults in word order and ambiguity. A university programme page, so used only for the definition and the list of checks; no earnings or demand figures are used.",
+    "American Translators Association, 'How to Land Your First Gig as a Freelance Translator' (https://www.atanet.org/starting-your-career/how-to-land-your-first-gig-as-a-freelance-translator/, read 2027-01-01): agencies usually administer a test you must pass before you begin working with them; to build a portfolio you might start with subtitles for YouTubers or translating a friend's website; being a specialist rather than a generalist may help. The video says 'agencies usually give a test', 'start small' and 'pick one topic you know'.",
+    "No income figures, pay rates or demand claims are made. 'Pick a language you know well' is plain advice: you can only judge what you understand."
+  ],
+  "lines": [
+    { "text": "Can you get paid to fix what AI translates?", "gap": 0.32 },
+    { "text": "Well, machine translation is fast but it still slips, so people review it, and that job is called post editing.", "gap": 0.3 },
+    { "text": "Step one, pick two languages you know really well, because you can only fix what you can judge." },
+    { "text": "Step two, translate a short text with a free tool, then read both versions side by side." },
+    { "text": "Step three, fix what slipped, like a wrong term, odd word order, or a meaning that got lost." },
+    { "text": "Here's the catch: agencies usually give a test first, so practice before you apply.", "gap": 0.4 },
+    { "text": "So start small, like subtitles for a friend's video, and stick to one topic you know." },
+    { "text": "Can you get paid to fix AI translations? Yes, if you can spot what it missed." }
+  ]
+}
